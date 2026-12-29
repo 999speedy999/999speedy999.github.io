@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.app_999speedy999.twa",
+        "sha256_cert_fingerprints": ["68:B0:0C:D8:E3:A0:C3:6B:80:B3:D1:BA:85:21:7B:FA:DE:62:B9:F7:E3:B8:A9:0E:A9:45:54:FE:65:64:28:56"]
+      }
+    }]
